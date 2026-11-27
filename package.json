@@ -1,0 +1,329 @@
+{
+  "name": "zovo-elixir-mix-phoenix-viewer",
+  "displayName": "Elixir Mix & Phoenix Viewer",
+  "description": "Inspect mix.exs, mix.lock, config.exs, runtime.exs, prod.exs and .credo.exs offline in VS Code: Hex dependency matrix, Mix aliases, OTP apps and secret hygiene audit.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/elixir-mix-phoenix-viewer-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/elixir-mix-phoenix-viewer-vscode/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/elixir-mix-phoenix-viewer-vscode#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "elixir",
+    "phoenix",
+    "mix",
+    "hex",
+    "otp",
+    "ecto",
+    "credo",
+    "viewer"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-elixirview.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-elixirview.viewer",
+        "displayName": "Elixir Mix & Phoenix Viewer",
+        "selector": [
+          {
+            "filenamePattern": "mix.exs"
+          },
+          {
+            "filenamePattern": "mix.lock"
+          },
+          {
+            "filenamePattern": "config.exs"
+          },
+          {
+            "filenamePattern": "runtime.exs"
+          },
+          {
+            "filenamePattern": "prod.exs"
+          },
+          {
+            "filenamePattern": "dev.exs"
+          },
+          {
+            "filenamePattern": ".credo.exs"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoElixirview.openWith",
+        "title": "Open in Elixir Mix & Phoenix Viewer",
+        "category": "Elixir Mix & Phoenix Viewer",
+        "icon": "$(package)"
+      },
+      {
+        "command": "zovoElixirview.openSample",
+        "title": "Open the Sample Mix File",
+        "category": "Elixir Mix & Phoenix Viewer"
+      },
+      {
+        "command": "zovoElixirview.openWalkthrough",
+        "title": "Get Started",
+        "category": "Elixir Mix & Phoenix Viewer"
+      },
+      {
+        "command": "zovoElixirview.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Elixir Mix & Phoenix Viewer"
+      },
+      {
+        "command": "zovoElixirview.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Elixir Mix & Phoenix Viewer"
+      },
+      {
+        "command": "zovoElixirview.auditElixirConfig",
+        "title": "Audit Elixir & Phoenix security (Pro, 1 free try)",
+        "category": "Elixir Mix & Phoenix Viewer"
+      },
+      {
+        "command": "zovoElixirview.diffElixirConfigs",
+        "title": "Compare two Elixir configs (Pro, 1 free try)",
+        "category": "Elixir Mix & Phoenix Viewer"
+      },
+      {
+        "command": "zovoElixirview.exportElixirInventory",
+        "title": "Export Elixir config inventory (Pro, 1 free try)",
+        "category": "Elixir Mix & Phoenix Viewer"
+      },
+      {
+        "command": "zovoElixirview.zovoPro.auditElixirConfig",
+        "title": "Zovo Pro: Audit Elixir & Phoenix security"
+      },
+      {
+        "command": "zovoElixirview.zovoPro.diffElixirConfigs",
+        "title": "Zovo Pro: Compare two Elixir configs"
+      },
+      {
+        "command": "zovoElixirview.zovoPro.exportElixirInventory",
+        "title": "Zovo Pro: Export Elixir config inventory"
+      },
+      {
+        "command": "zovoElixirview.zovoTitle.auditElixirConfig",
+        "title": "Zovo Pro: Audit Elixir & Phoenix security"
+      },
+      {
+        "command": "zovoElixirview.zovoTitle.diffElixirConfigs",
+        "title": "Zovo Pro: Compare two Elixir configs"
+      },
+      {
+        "command": "zovoElixirview.zovoTitle.exportElixirInventory",
+        "title": "Zovo Pro: Export Elixir config inventory"
+      },
+      {
+        "command": "zovoElixirview.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoElixirview.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoElixirview.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoElixirview.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoElixirview.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoElixirview.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoElixirview.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoElixirview.zovoTitle.auditElixirConfig",
+          "when": "activeCustomEditorId == 'zovo-elixirview.viewer' && config.zovoElixirview.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoElixirview.zovoTitle.diffElixirConfigs",
+          "when": "activeCustomEditorId == 'zovo-elixirview.viewer' && config.zovoElixirview.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoElixirview.zovoTitle.exportElixirInventory",
+          "when": "activeCustomEditorId == 'zovo-elixirview.viewer' && config.zovoElixirview.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoElixirview.openWith",
+          "when": "resourceFilename =~ /^(mix\\.(exs|lock)|(config|runtime|prod|dev)\\.exs|\\.credo\\.exs)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoElixirview.zovoPro.auditElixirConfig",
+          "when": "resourceFilename =~ /^(mix\\.(exs|lock)|(config|runtime|prod|dev)\\.exs|\\.credo\\.exs)$/i && !explorerResourceIsFolder && config.zovoElixirview.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoElixirview.zovoPro.diffElixirConfigs",
+          "when": "resourceFilename =~ /^(mix\\.(exs|lock)|(config|runtime|prod|dev)\\.exs|\\.credo\\.exs)$/i && !explorerResourceIsFolder && config.zovoElixirview.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoElixirview.zovoPro.exportElixirInventory",
+          "when": "resourceFilename =~ /^(mix\\.(exs|lock)|(config|runtime|prod|dev)\\.exs|\\.credo\\.exs)$/i && !explorerResourceIsFolder && config.zovoElixirview.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "zovoElixirview.auditElixirConfig",
+          "when": "config.zovoElixirview.showProTools"
+        },
+        {
+          "command": "zovoElixirview.diffElixirConfigs",
+          "when": "config.zovoElixirview.showProTools"
+        },
+        {
+          "command": "zovoElixirview.exportElixirInventory",
+          "when": "config.zovoElixirview.showProTools"
+        },
+        {
+          "command": "zovoElixirview.zovoPro.auditElixirConfig",
+          "when": "false"
+        },
+        {
+          "command": "zovoElixirview.zovoPro.diffElixirConfigs",
+          "when": "false"
+        },
+        {
+          "command": "zovoElixirview.zovoPro.exportElixirInventory",
+          "when": "false"
+        },
+        {
+          "command": "zovoElixirview.zovoTitle.auditElixirConfig",
+          "when": "false"
+        },
+        {
+          "command": "zovoElixirview.zovoTitle.diffElixirConfigs",
+          "when": "false"
+        },
+        {
+          "command": "zovoElixirview.zovoTitle.exportElixirInventory",
+          "when": "false"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Elixir Mix & Phoenix Viewer",
+      "properties": {
+        "zovoElixirview.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Elixir and Phoenix config files up to this size open in Elixir Mix & Phoenix Viewer."
+        },
+        "zovoElixirview.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed Hex dependencies, Mix aliases, OTP settings and hygiene checks shown on one page."
+        },
+        "zovoElixirview.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (security audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoElixirview.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 Elixir or Phoenix config files open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoElixirview.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.elixirview.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoElixirview.start",
+        "title": "Get started with Elixir Mix & Phoenix Viewer",
+        "description": "Inspect mix.exs, mix.lock, config.exs, runtime.exs, prod.exs and .credo.exs offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open an Elixir or Phoenix config file",
+            "description": "Click any mix.exs, mix.lock, config.exs, runtime.exs, prod.exs or .credo.exs file in the Explorer, or run Open in Elixir Mix & Phoenix Viewer.\n[Open the sample Mix file](command:zovoElixirview.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A mix.exs file open in the viewer showing Hex packages, Mix aliases, OTP settings and security findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoElixirview.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}

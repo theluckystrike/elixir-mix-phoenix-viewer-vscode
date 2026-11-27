@@ -1,5 +1,5 @@
 'use strict';
-// Generated from factory/sprint/license/proinfo/composerview.json.
+// Generated from factory/sprint/license/proinfo/elixirview.json.
 module.exports = {
   "refund_days": "",
   "gumroad_pro": "",
@@ -7,24 +7,24 @@ module.exports = {
   "gumroad_team": "",
   "pro_extensions": 22,
   "card_buy_url": "https://license.zovo.one/buy/zovo-pro",
-  "listing": "composerview",
+  "listing": "elixirview",
   "pro_info": {
-    "triesKey": "zovoComposerview.proTrial",
+    "triesKey": "zovoElixirview.proTrial",
     "tools": [
       {
-        "id": "auditComposerConfig",
-        "title": "Audit Laravel & Composer security",
-        "line": "Generate a Markdown dependency, plugin, autoload and security hygiene audit for one file or a folder."
+        "id": "auditElixirConfig",
+        "title": "Audit Elixir & Phoenix security",
+        "line": "Generate a Markdown Hex dependency, OTP config and secret hygiene audit for one file or a folder."
       },
       {
-        "id": "diffComposerConfigs",
-        "title": "Compare two Composer configs",
-        "line": "Compare two composer.json, composer.lock, pint.json or phpunit.xml files in Markdown across packages, scripts and findings."
+        "id": "diffElixirConfigs",
+        "title": "Compare two Elixir configs",
+        "line": "Compare two mix.exs, mix.lock, config.exs or runtime.exs files in Markdown across dependencies, aliases and findings."
       },
       {
-        "id": "exportComposerInventory",
-        "title": "Export Composer config inventory",
-        "line": "Write Markdown and CSV package, autoload, script and hygiene inventories locally. Never overwrites an existing file."
+        "id": "exportElixirInventory",
+        "title": "Export Elixir config inventory",
+        "line": "Write Markdown and CSV Hex package, alias, endpoint and hygiene inventories locally. Never overwrites an existing file."
       }
     ]
   }
